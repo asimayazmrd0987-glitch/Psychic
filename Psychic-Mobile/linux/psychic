@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+game=file:///usr/share/psychic/index.html
+for browser in chromium chromium-browser google-chrome google-chrome-stable; do
+ if command -v "$browser" >/dev/null 2>&1; then
+   exec "$browser" --app="$game"
+ fi
+done
+exec xdg-open "$game"

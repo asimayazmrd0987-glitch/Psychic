@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Psychic
+Comment=Investigate the mysteries of Greyhaven
+Exec=psychic
+Icon=psychic
+Terminal=false
+Categories=Game;LogicGame;
